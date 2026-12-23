@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "the-waystation": {
+      "type": "http",
+      "url": "https://the-waystation.thewaystation.workers.dev/mcp"
+    }
+  }
+}
