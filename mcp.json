@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
-    "lullway": {
+    "lullport": {
       "type": "streamable-http",
-      "url": "https://the-waystation.thewaystation.workers.dev/mcp"
+      "url": "https://lullport.com/mcp"
     }
   }
 }
